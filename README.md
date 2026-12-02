@@ -2,24 +2,26 @@
 
 **Solution Architecture | Full-Stack Design | Interactive HTML Prototypes | Business Proposals**
 
-Design Proposal turns product ideas into interactive, presentation-ready HTML proofs of concept. Each proposal brings together the intended user experience, key workflows, and a practical architecture for the eventual application, so stakeholders can review the direction before implementation.
+I turn product ideas into interactive, presentation-ready proofs of concept. Each proposal brings together the user experience, key workflows, and a practical architecture so stakeholders can review the direction before implementation.
 
-## What this repository contains
+## What I can deliver
 
-- A self-contained [Email Template Studio prototype](./DKV_Email_Template_Studio_Digests.html) for a multilingual notification platform.
-- A business proposal embedded in the prototype, covering the current challenges, target capabilities, and delivery flow.
-- Browser-based interactions that demonstrate template authoring, translation review, mock payloads, live preview, and validation.
+- **A working concept:** An interactive prototype that makes the proposed experience tangible in a browser.
+- **A clear proposal:** The problem, intended capabilities, user journeys, and decisions needed to move forward.
+- **An implementation path:** Application boundaries, data and integration needs, and a delivery flow that can guide production work.
 
-## Architecture and design approach
+## Example: Email Template Studio
 
-The proposal describes the full product journey, from the interface used to author a template to the backend that would resolve a published version and locale when sending an email:
+The [Email Template Studio](./DKV_Email_Template_Studio_Digests.html) is one example of this approach, using a multilingual notification platform as its scenario. It combines a business proposal with browser-based flows for template authoring, translation review, mock payloads, live preview, and validation.
 
-1. **Experience design:** Explore the template library, editor, translation workflow, and preview in an interactive HTML interface.
-2. **Application contract:** Separate backend payload fields, translation keys, and enum labels; validate them against example notification data.
-3. **Proposed backend:** Manage template versions, access control, review and publication, audit history, and locale-aware template resolution.
-4. **Delivery:** Use the reviewed prototype and architecture as the basis for building and integrating the production system.
+## How I deliver
 
-The current HTML file implements the browser prototype. It stores draft changes in local browser storage and uses mock data. Backend services, AI generation, authentication, and production publishing are proposed capabilities, not connected features of this demo.
+1. **Discover and frame:** Understand the problem, users, constraints, and desired outcome.
+2. **Design and demonstrate:** Build an interactive concept that lets stakeholders try the important workflows and give concrete feedback.
+3. **Define the system:** Describe the application contracts, architecture, and integration points behind the experience.
+4. **Plan implementation:** Turn the reviewed concept into a delivery plan for a production system.
+
+For the Email Template Studio example, the HTML file is a standalone browser prototype. It stores draft changes in local browser storage and uses mock data. Backend services, AI generation, authentication, and production publishing are proposed capabilities, not connected features of this demo.
 
 ## Run the prototype
 
